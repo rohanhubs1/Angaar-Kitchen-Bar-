@@ -1,0 +1,38 @@
+:root {
+  /* Core Palette (strict visual direction) */
+  --bg-espresso: #17110D;
+  --bg-espresso-deep: #100B08;
+  --bg-espresso-elevated: #211812;
+  --bg-espresso-card: #1D1510;
+  --cream: #F3E9D8;
+  --cream-muted: rgba(243, 233, 216, 0.72);
+  --cream-faint: rgba(243, 233, 216, 0.12);
+  --clay: #A8452A;
+  --clay-deep: #7D301C;
+  --saffron: #D9A441;
+  --saffron-soft: rgba(217, 164, 65, 0.18);
+  --saffron-hairline: rgba(217, 164, 65, 0.28);
+  --smoke: #8C8279;
+
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-hindi: 'Noto Sans Devanagari', 'DM Sans', sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1360px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --section-py: clamp(4.5rem, 9vw, 8.5rem);
+  --nav-height: 78px;
+
+  /* Radii & Motion */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[lang='hi'] {
+  --font-sans: 'Noto Sans Devanagari', 'DM Sans', sans-serif;
+  --font-serif: 'Noto Sans Devanagari', 'Playfair Display', serif;
+}

@@ -1,0 +1,45 @@
+.mobile-float-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 850;
+  padding: 0.65rem 0.85rem calc(0.65rem + env(safe-area-inset-bottom));
+  background: rgba(16, 11, 8, 0.94);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(217, 164, 65, 0.25);
+}
+
+.mobile-float-bar__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.72rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.mobile-float-bar__btn--primary {
+  background: var(--saffron);
+  color: var(--bg-espresso);
+}
+
+.mobile-float-bar__btn--whatsapp {
+  background: rgba(168, 69, 42, 0.22);
+  border: 1px solid var(--clay);
+  color: var(--cream);
+}
+
+@media (min-width: 769px) {
+  .mobile-float-bar {
+    display: none;
+  }
+}

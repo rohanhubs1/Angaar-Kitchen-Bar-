@@ -1,0 +1,36 @@
+.ember-field {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.ember-dot {
+  position: absolute;
+  bottom: -12px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #f6c96c 0%, var(--saffron) 45%, var(--clay) 100%);
+  opacity: 0;
+  will-change: transform, opacity;
+  animation-name: emberFloat;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes emberFloat {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.8);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.75;
+  }
+  75% {
+    opacity: 0.38;
+  }
+  100% {
+    transform: translate3d(var(--ember-drift, 16px), -72vh, 0) scale(0.3);
+    opacity: 0;
+  }
+}

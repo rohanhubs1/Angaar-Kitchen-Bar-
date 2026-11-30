@@ -1,0 +1,223 @@
+.keepsake-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 990;
+  background: rgba(10, 7, 5, 0.9);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.keepsake-shell {
+  width: 100%;
+  max-width: 680px;
+  max-height: calc(100svh - 2rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.keepsake-toolbar {
+  flex-shrink: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.keepsake-close {
+  margin-left: auto;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--bg-espresso-elevated);
+  border: 1px solid var(--saffron-hairline);
+  color: var(--cream);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.keepsake-card {
+  background:
+    radial-gradient(circle at 50% 10%, rgba(168, 69, 42, 0.2), transparent 55%),
+    #17110D;
+  border: 1px solid var(--saffron);
+  padding: 1.15rem;
+  border-radius: var(--radius-sm);
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  color: #F3E9D8;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+}
+
+.keepsake-card__border {
+  border: 1px solid rgba(217, 164, 65, 0.35);
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.keepsake-card__head {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.keepsake-card__emblem {
+  color: #D9A441;
+  border: 1px solid rgba(217, 164, 65, 0.45);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.keepsake-card__badge {
+  color: #D9A441;
+  font-size: 0.68rem;
+}
+
+.keepsake-card__brand {
+  font-size: clamp(1.7rem, 4vw, 2.3rem);
+  color: #F3E9D8;
+}
+
+.keepsake-card__heading {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: #D9A441;
+  font-size: 1.15rem;
+}
+
+.keepsake-card__sub {
+  font-size: 0.85rem;
+  color: #8C8279;
+}
+
+.keepsake-card__divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(217, 164, 65, 0.6), transparent);
+}
+
+.keepsake-card__courses {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.keepsake-row__kicker {
+  color: #D9A441;
+  font-size: 0.66rem;
+}
+
+.keepsake-row__title {
+  margin-top: 0.15rem;
+  font-size: 1.15rem;
+  color: #F3E9D8;
+}
+
+.keepsake-row__note {
+  font-size: 0.86rem;
+  color: rgba(243, 233, 216, 0.72);
+}
+
+.keepsake-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.keepsake-group__label {
+  color: #D9A441;
+  font-size: 0.68rem;
+  border-bottom: 1px solid rgba(217, 164, 65, 0.22);
+  padding-bottom: 0.2rem;
+}
+
+.keepsake-item-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+}
+
+.keepsake-item-line__price {
+  font-family: var(--font-mono);
+  color: #D9A441;
+  font-size: 0.9rem;
+}
+
+.keepsake-card__foot {
+  border-top: 1px solid rgba(217, 164, 65, 0.28);
+  padding-top: 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.keepsake-card__totals {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: #D9A441;
+}
+
+.keepsake-card__disclaimer {
+  font-size: 0.78rem;
+  color: rgba(243, 233, 216, 0.75);
+}
+
+.keepsake-card__addr {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: #8C8279;
+}
+
+/* Print-only stylesheet: prints ONLY the gold-on-espresso keepsake card */
+@media print {
+  @page {
+    margin: 12mm;
+  }
+
+  body {
+    background: #17110D !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  #keepsake-print-card,
+  #keepsake-print-card * {
+    visibility: visible !important;
+  }
+
+  #keepsake-print-card {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100% !important;
+    max-height: none !important;
+    overflow: visible !important;
+    background: #17110D !important;
+    color: #F3E9D8 !important;
+    box-shadow: none !important;
+  }
+}

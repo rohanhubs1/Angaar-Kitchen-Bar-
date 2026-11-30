@@ -1,0 +1,318 @@
+.inspector-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 980;
+  background: rgba(10, 7, 5, 0.88);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(0.75rem, 2.5vh, 1.5rem) 1rem;
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.inspector-modal {
+  position: relative;
+  width: 100%;
+  max-width: 960px;
+  max-height: calc(100svh - 1.5rem);
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(168, 69, 42, 0.16), transparent 55%),
+    var(--bg-espresso-elevated);
+  border: 1px solid rgba(217, 164, 65, 0.36);
+  border-radius: var(--radius-md);
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.72);
+  overflow: hidden;
+}
+
+.inspector-scroll-body {
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+  overscroll-behavior: contain;
+}
+
+.inspector-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 6;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(16, 11, 8, 0.86);
+  border: 1px solid rgba(217, 164, 65, 0.32);
+  color: var(--cream);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.inspector-close:hover {
+  border-color: var(--saffron);
+  color: var(--saffron);
+}
+
+.inspector-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  padding: clamp(1.35rem, 3.5vw, 2.5rem);
+}
+
+@media (min-width: 780px) {
+  .inspector-grid {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 2.5rem;
+    align-items: start;
+  }
+}
+
+.inspector-badges {
+  margin-top: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.inspector-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding-right: 2.75rem;
+}
+
+.inspector-cat {
+  color: var(--saffron);
+}
+
+.inspector-price {
+  font-family: var(--font-mono);
+  font-size: 1.3rem;
+  color: var(--saffron);
+  font-weight: 500;
+}
+
+.inspector-title {
+  margin-top: 0.4rem;
+  font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+  line-height: 1.15;
+}
+
+.inspector-desc {
+  margin-top: 0.7rem;
+  color: var(--cream);
+  font-size: 0.98rem;
+}
+
+.inspector-story {
+  margin-top: 0.55rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--cream-muted);
+  font-size: 0.95rem;
+}
+
+.inspector-evening-row {
+  margin-top: 1.1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.inspector-add-btn {
+  padding: 0.72rem 1.3rem;
+}
+
+.inspector-tray-pill {
+  background: rgba(217, 164, 65, 0.12);
+  border: 1px solid var(--saffron-hairline);
+  color: var(--saffron);
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.inspector-tray-pill:hover {
+  border-color: var(--saffron);
+}
+
+/* Metrics 2x2 Grid */
+.inspector-metrics {
+  margin-top: 1.35rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.7rem;
+}
+
+.inspector-metric-card {
+  background: rgba(16, 11, 8, 0.65);
+  border: 1px solid rgba(217, 164, 65, 0.18);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.inspector-metric-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.64rem;
+  color: var(--smoke);
+}
+
+.inspector-metric-val {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--cream);
+}
+
+.spice-meter {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.15rem;
+}
+
+.spice-pip {
+  width: 14px;
+  height: 6px;
+  border-radius: 2px;
+  background: rgba(243, 233, 216, 0.14);
+}
+
+.spice-pip.is-lit {
+  background: linear-gradient(90deg, var(--clay), var(--saffron));
+}
+
+/* Ingredients Chips */
+.inspector-section {
+  margin-top: 1.25rem;
+}
+
+.inspector-label {
+  color: var(--smoke);
+  font-size: 0.66rem;
+  margin-bottom: 0.5rem;
+}
+
+.inspector-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.inspector-chip {
+  font-size: 0.82rem;
+  color: var(--cream);
+  background: rgba(243, 233, 216, 0.05);
+  border: 1px solid rgba(243, 233, 216, 0.14);
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+}
+
+/* Pairing Card */
+.inspector-pairing-btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--saffron-hairline);
+  background: rgba(217, 164, 65, 0.07);
+  color: var(--cream);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.inspector-pairing-btn:hover {
+  border-color: var(--saffron);
+  background: rgba(217, 164, 65, 0.14);
+}
+
+.inspector-pairing-name {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+}
+
+.inspector-pairing-meta {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--saffron);
+}
+
+.inspector-footer-notes {
+  margin-top: 1.35rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(243, 233, 216, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.inspector-allergen-val {
+  font-size: 0.88rem;
+  color: var(--cream);
+}
+
+.inspector-note-small {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--saffron);
+}
+
+.inspector-note-muted {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--smoke);
+}
+
+/* Stepper */
+.inspector-stepper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.85rem clamp(1.25rem, 3vw, 2.5rem);
+  background: rgba(16, 11, 8, 0.9);
+  border-top: 1px solid rgba(217, 164, 65, 0.2);
+}
+
+.inspector-step-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: transparent;
+  border: none;
+  color: var(--cream-muted);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.inspector-step-btn:hover {
+  color: var(--saffron);
+}
+
+.inspector-step-count {
+  color: var(--saffron);
+  font-size: 0.72rem;
+}

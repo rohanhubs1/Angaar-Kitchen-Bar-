@@ -1,0 +1,221 @@
+.events-hero {
+  padding-top: calc(var(--nav-height) + clamp(3rem, 6vw, 5rem));
+  padding-bottom: 3rem;
+}
+
+.events-hero__title {
+  margin-top: 0.85rem;
+  font-size: clamp(2.5rem, 6vw, 4.6rem);
+}
+
+.events-hero__sub {
+  margin-top: 0.85rem;
+  color: var(--cream-muted);
+  max-width: 56ch;
+}
+
+.events-calendar {
+  padding-block: 3.5rem;
+  background: var(--bg-espresso-deep);
+}
+
+.events-calendar__head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.events-calendar__icon {
+  color: var(--saffron);
+}
+
+.events-calendar__title {
+  font-size: 1.55rem;
+}
+
+.calendar-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+}
+
+.cal-card {
+  border: 1px solid var(--saffron-hairline);
+  background: var(--bg-espresso);
+  padding: 1.4rem;
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.cal-card__date-box {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.cal-card__day {
+  font-family: var(--font-serif);
+  font-size: 2.3rem;
+  line-height: 1;
+  color: var(--saffron);
+}
+
+.cal-card__month-col {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  color: var(--smoke);
+}
+
+.cal-card__tag {
+  margin-top: 0.35rem;
+  color: var(--clay);
+}
+
+.cal-card__title {
+  font-size: 1.25rem;
+}
+
+.cal-card__time {
+  margin-top: auto;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--cream-muted);
+}
+
+.events-offerings {
+  padding-block: var(--section-py);
+}
+
+.events-offerings__title {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  margin-bottom: 3rem;
+}
+
+.offerings-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.offering-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+@media (min-width: 860px) {
+  .offering-card {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 3.5rem;
+  }
+  .offering-card--reverse .offering-card__media {
+    order: 2;
+  }
+}
+
+.offering-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid rgba(217, 164, 65, 0.22);
+}
+
+.offering-card__cat {
+  color: var(--saffron);
+}
+
+.offering-card__cap {
+  color: var(--smoke);
+}
+
+.offering-card__title {
+  margin-top: 1rem;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+}
+
+.offering-card__desc {
+  margin-top: 0.75rem;
+  color: var(--cream-muted);
+}
+
+.offering-card__highlights {
+  margin: 1.25rem 0 0;
+  padding-left: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  color: var(--cream);
+  font-size: 0.92rem;
+}
+
+.events-enquiry {
+  padding-block: var(--section-py);
+  background: var(--bg-espresso-deep);
+  border-top: 1px solid var(--saffron-hairline);
+}
+
+.events-enquiry__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+@media (min-width: 900px) {
+  .events-enquiry__grid {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 4rem;
+  }
+}
+
+.events-enquiry__title {
+  margin-top: 0.75rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.events-enquiry__sub {
+  margin-top: 0.85rem;
+  color: var(--cream-muted);
+}
+
+.events-enquiry__form-wrap {
+  background: var(--bg-espresso-elevated);
+  border: 1px solid var(--saffron-hairline);
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border-radius: var(--radius-md);
+}
+
+.events-enquiry__form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+}
+
+@media (min-width: 640px) {
+  .events-enquiry__form {
+    grid-template-columns: 1fr 1fr;
+  }
+  .events-enquiry__full {
+    grid-column: 1 / -1;
+  }
+}
+
+.events-enquiry__sent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.9rem;
+  color: var(--saffron);
+}
+
+.events-enquiry__sent p {
+  color: var(--cream-muted);
+}

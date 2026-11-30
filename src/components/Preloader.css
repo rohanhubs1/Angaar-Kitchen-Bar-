@@ -1,0 +1,67 @@
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: radial-gradient(circle at 50% 45%, #231812 0%, #17110D 58%, #0e0907 100%);
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+}
+
+.preloader__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.35rem;
+  text-align: center;
+}
+
+.preloader__flame {
+  width: 44px;
+  height: 64px;
+}
+
+.preloader__crest-wrap {
+  width: min(76vw, 270px);
+  display: grid;
+  place-items: center;
+}
+
+.preloader__wordmark {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.preloader__name {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  letter-spacing: 0.22em;
+  color: var(--cream);
+  padding-left: 0.22em;
+}
+
+.preloader__sub {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  color: var(--saffron);
+}
+
+.preloader__skip {
+  margin-top: 0.75rem;
+  background: transparent;
+  border: none;
+  color: var(--smoke);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 0.35rem 0.75rem;
+  transition: color 0.2s ease;
+}
+
+.preloader__skip:hover {
+  color: var(--cream);
+}

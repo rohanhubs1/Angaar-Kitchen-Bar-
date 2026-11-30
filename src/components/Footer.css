@@ -1,0 +1,101 @@
+.site-footer {
+  background: var(--bg-espresso-deep);
+  padding-top: clamp(3.5rem, 6vw, 5.5rem);
+  padding-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.site-footer__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 2.5rem;
+  padding-top: 3rem;
+}
+
+.site-footer__heading {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--saffron);
+  margin-bottom: 1rem;
+}
+
+.site-footer__text {
+  font-size: 0.94rem;
+  color: var(--cream);
+  margin-bottom: 0.25rem;
+}
+
+.site-footer__muted {
+  font-size: 0.86rem;
+  color: var(--smoke);
+}
+
+.site-footer__hours-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.92rem;
+}
+
+.site-footer__note {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--smoke);
+  opacity: 0.8;
+  margin-top: 0.5rem;
+}
+
+.site-footer__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  font-size: 0.92rem;
+  color: var(--cream-muted);
+}
+
+.site-footer__links a {
+  transition: color 0.2s ease;
+}
+
+.site-footer__links a:hover {
+  color: var(--saffron);
+}
+
+.site-footer__wordmark-wrap {
+  margin-top: clamp(3rem, 6vw, 5rem);
+  text-align: center;
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.site-footer__wordmark {
+  font-family: var(--font-serif);
+  font-size: clamp(4.2rem, 17vw, 14rem);
+  line-height: 0.88;
+  letter-spacing: 0.16em;
+  padding-left: 0.16em;
+  color: rgba(217, 164, 65, 0.08);
+  -webkit-text-stroke: 1px rgba(217, 164, 65, 0.72);
+  text-shadow: 0 0 60px rgba(217, 164, 65, 0.32);
+  opacity: 0.55;
+}
+
+.site-footer__bottom {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(243, 233, 216, 0.08);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--smoke);
+  text-align: center;
+}
