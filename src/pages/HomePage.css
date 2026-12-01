@@ -320,10 +320,18 @@
   transition: opacity 0.35s ease, transform 0.35s var(--ease-editorial);
 }
 
-.sig-card:hover .sig-card__ingredients-overlay,
-.sig-card:focus-within .sig-card__ingredients-overlay {
-  opacity: 1;
-  transform: translateY(0);
+@media (hover: hover) and (pointer: fine) {
+  .sig-card:hover .sig-card__ingredients-overlay,
+  .sig-card:focus-within .sig-card__ingredients-overlay {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (hover: none), (max-width: 768px) {
+  .sig-card__ingredients-overlay {
+    display: none;
+  }
 }
 
 .sig-card__ing-label {

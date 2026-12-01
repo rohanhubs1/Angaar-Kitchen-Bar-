@@ -9,6 +9,7 @@ html {
   color: var(--cream);
   font-size: 16px;
   scroll-behavior: auto; /* Handled by Lenis */
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -19,7 +20,7 @@ body {
   color: var(--cream);
   font-family: var(--font-sans);
   line-height: 1.65;
-  overflow-x: hidden;
+  overflow-x: clip;
   position: relative;
 }
 

@@ -100,15 +100,37 @@
   text-align: center;
 }
 
+.site-footer__col {
+  min-width: 0;
+}
+
+.site-footer__text,
+.site-footer__muted,
+.site-footer__links a,
+.site-footer__links span {
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 640px) {
   .site-footer {
-    padding-top: 2.5rem;
+    padding-top: 2rem;
     padding-bottom: 1.25rem;
   }
   .site-footer__grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 1.5rem 1rem;
-    padding-top: 1.75rem;
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+    padding-top: 1.5rem;
+  }
+  .site-footer__heading {
+    margin-bottom: 0.45rem;
+  }
+  .site-footer__col:nth-child(3) .site-footer__links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.45rem 1.15rem;
+  }
+  .site-footer__hours-row {
+    margin-bottom: 0.45rem;
   }
   .site-footer__wordmark-wrap {
     margin-top: 2rem;
