@@ -136,6 +136,15 @@
   padding-block: 3.5rem var(--section-py);
 }
 
+.menu-layout > *,
+.menu-content,
+.menu-items-list,
+.menu-dish,
+.menu-dish__trigger > *,
+.menu-dish__info {
+  min-width: 0;
+}
+
 @media (min-width: 960px) {
   .menu-layout {
     grid-template-columns: 240px 1fr;
@@ -528,4 +537,122 @@
   font-family: var(--font-mono);
   font-size: 0.72rem;
   color: var(--saffron);
+}
+
+@media (max-width: 768px) {
+  .menu-hero {
+    padding-top: calc(var(--nav-height) + 1rem);
+    padding-bottom: 1rem;
+  }
+  .menu-hero--compact {
+    padding-top: calc(var(--nav-height) + 0.35rem);
+    padding-bottom: 0.4rem;
+  }
+  .menu-hero__top-row {
+    gap: 0.75rem;
+  }
+  .menu-hero__title {
+    margin-top: 0.35rem;
+    font-size: 2rem;
+  }
+  .menu-hero--compact .menu-hero__title {
+    font-size: 1.45rem;
+  }
+  .menu-hero__sub {
+    font-size: 0.88rem;
+    margin-top: 0.4rem;
+  }
+  .menu-mode-btn {
+    padding: 0.42rem 0.68rem;
+    font-size: 0.65rem;
+    gap: 0.3rem;
+  }
+  .menu-allergy-banner {
+    display: none;
+  }
+  .menu-filters {
+    margin-top: 0.9rem;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 0.45rem;
+    padding-bottom: 0.25rem;
+  }
+  .menu-filters::-webkit-scrollbar {
+    display: none;
+  }
+  .menu-filter-btn {
+    padding: 0.38rem 0.75rem;
+    font-size: 0.66rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .menu-layout {
+    gap: 1.25rem;
+    padding-block: 1.5rem 2.5rem;
+  }
+  .menu-category {
+    margin-bottom: 2.25rem;
+  }
+  .menu-category__head {
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+  }
+  .menu-category__title {
+    font-size: 1.45rem;
+  }
+  .menu-items-list {
+    gap: 0.75rem;
+  }
+  .menu-dish__trigger {
+    grid-template-columns: 64px 1fr;
+    gap: 0.75rem;
+    padding: 0.72rem;
+  }
+  .menu-dish__row {
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  .menu-dish__name {
+    font-size: 1.02rem;
+    line-height: 1.25;
+  }
+  .menu-dish__dots {
+    display: none;
+  }
+  .menu-dish__price {
+    font-size: 0.85rem;
+  }
+  .menu-dish__desc {
+    margin-top: 0.25rem;
+    font-size: 0.82rem;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .menu-dish__badges {
+    margin-top: 0.5rem;
+    gap: 0.35rem;
+  }
+  .diet-badge {
+    font-size: 0.6rem;
+    padding: 0.16rem 0.42rem;
+  }
+  .tasting-section__head {
+    gap: 1.15rem;
+    margin-bottom: 1.5rem;
+  }
+  .tasting-course {
+    grid-template-columns: 44px 1fr;
+    gap: 0.85rem;
+    padding-block: 1.15rem;
+  }
+  .tasting-course__num {
+    font-size: 1.65rem;
+  }
+  .tasting-course__dish {
+    font-size: 1.2rem;
+  }
 }

@@ -1,31 +1,5 @@
 .tray-launcher {
-  position: fixed;
-  right: 1.25rem;
-  bottom: 5.15rem;
-  z-index: 860;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.65rem;
-  background: var(--bg-espresso-deep);
-  border: 1px solid var(--saffron);
-  color: var(--cream);
-  padding: 0.72rem 1.15rem;
-  border-radius: 999px;
-  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.55), 0 0 24px rgba(217, 164, 65, 0.18);
-  cursor: pointer;
-  transition: transform 0.25s var(--ease-editorial), box-shadow 0.25s ease;
-}
-
-@media (min-width: 769px) {
-  .tray-launcher {
-    display: none; /* Desktop uses Navbar "My Evening" button so it never overlaps the book */
-  }
-}
-
-@media (max-width: 768px) {
-  .tray-launcher.has-qr-bar {
-    bottom: 8.2rem;
-  }
+  display: none; /* Navbar "My Evening" button is fixed on all viewports so nothing overlaps the menu book or controls */
 }
 
 .tray-launcher:hover {

@@ -537,3 +537,166 @@
 .home-cta__btn {
   margin-top: 0.5rem;
 }
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 100svh;
+    padding-bottom: 5.75rem;
+  }
+  .hero__headline {
+    margin-top: 0.75rem;
+    font-size: clamp(2.6rem, 11.5vw, 3.6rem);
+  }
+  .hero__sub {
+    margin-top: 0.9rem;
+    font-size: 0.94rem;
+    line-height: 1.5;
+  }
+  .hero__actions {
+    margin-top: 1.35rem;
+    gap: 0.65rem;
+  }
+  .hero__actions .btn-primary,
+  .hero__actions .btn-outline {
+    padding: 0.72rem 1.2rem;
+    font-size: 0.7rem;
+  }
+
+  .story-pin {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+  .story-pin__grid {
+    gap: 1.5rem;
+  }
+  .story-pin__title {
+    font-size: 1.85rem;
+    margin-top: 0.5rem;
+  }
+  .story-pin__lines {
+    margin-top: 1.25rem;
+    gap: 0.75rem;
+  }
+  .story-pin__line {
+    font-size: 0.92rem;
+    line-height: 1.45;
+  }
+  .story-pin__visuals {
+    gap: 0.75rem;
+    max-width: none;
+  }
+  .story-clip-card--2 {
+    transform: none;
+  }
+  .story-clip-card--3 {
+    display: none;
+  }
+
+  .signatures {
+    padding-block: 2.5rem;
+  }
+  .signatures__header {
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .signatures__title {
+    font-size: 1.8rem;
+  }
+  .signatures__track {
+    gap: 0.85rem;
+  }
+  .sig-card {
+    flex: 0 0 250px;
+  }
+  .sig-card__media .media-frame {
+    aspect-ratio: 16 / 10 !important;
+  }
+  .sig-card__body {
+    padding: 0.85rem 1rem 1rem;
+  }
+  .sig-card__title {
+    font-size: 1.12rem;
+  }
+  .sig-card__desc {
+    margin-top: 0.35rem;
+    font-size: 0.82rem;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .kitchen-reels {
+    padding-block: 2.5rem;
+  }
+  .kitchen-reels__head {
+    margin-bottom: 1.25rem;
+  }
+  .kitchen-reels__title {
+    font-size: 1.8rem;
+  }
+  .kitchen-reels__strip {
+    gap: 0.65rem;
+  }
+  .reel-card .media-frame {
+    aspect-ratio: 3 / 4 !important;
+  }
+  .reel-card__meta {
+    padding: 0.65rem 0.75rem;
+  }
+  .reel-card__title {
+    font-size: 0.84rem;
+  }
+
+  .ambience {
+    padding-block: 2.5rem;
+  }
+  .ambience__head {
+    margin-bottom: 1.35rem;
+  }
+  .ambience__title {
+    font-size: 1.8rem;
+  }
+  .ambience__sub {
+    font-size: 0.9rem;
+    margin-top: 0.45rem;
+  }
+  .ambience__masonry {
+    display: flex;
+    overflow-x: auto;
+    gap: 0.85rem;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding-bottom: 0.4rem;
+  }
+  .ambience__masonry::-webkit-scrollbar {
+    display: none;
+  }
+  .ambience__item {
+    flex: 0 0 74vw;
+    max-width: 280px;
+    scroll-snap-align: start;
+  }
+  .ambience__item .media-frame {
+    aspect-ratio: 4 / 3 !important;
+  }
+  .ambience__caption {
+    margin-top: 0.5rem;
+    font-size: 0.66rem;
+  }
+
+  .home-cta {
+    padding-block: 3rem;
+  }
+  .home-cta__inner {
+    gap: 1.15rem;
+  }
+  .home-cta__title {
+    font-size: 2rem;
+  }
+  .home-cta__slot-box {
+    padding: 0.55rem 0.9rem;
+    font-size: 0.82rem;
+  }
+}

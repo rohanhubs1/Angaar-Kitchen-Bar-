@@ -140,7 +140,7 @@ export function MenuCatalogue({ onSelectDish, isModalOpen }) {
 
         <div className="folio-spine" aria-hidden="true" />
 
-        <div className="folio-viewport">
+        <div className="folio-viewport" data-lenis-prevent>
           <AnimatePresence mode="wait" custom={direction}>
             <motion.div
               key={currentPage.id}

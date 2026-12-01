@@ -161,6 +161,10 @@ video {
   text-transform: uppercase;
 }
 
+.magnetic-btn {
+  display: inline-block;
+}
+
 /* Editorial Buttons */
 .btn-primary {
   display: inline-flex;

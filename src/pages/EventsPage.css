@@ -219,3 +219,82 @@
 .events-enquiry__sent p {
   color: var(--cream-muted);
 }
+
+@media (max-width: 768px) {
+  .events-hero {
+    padding-top: calc(var(--nav-height) + 1.25rem);
+    padding-bottom: 1.5rem;
+  }
+  .events-hero__title {
+    font-size: 2.1rem;
+  }
+  .events-calendar {
+    padding-block: 2rem;
+  }
+  .events-calendar__head {
+    margin-bottom: 1rem;
+  }
+  .calendar-strip {
+    display: flex;
+    overflow-x: auto;
+    gap: 0.85rem;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding-bottom: 0.35rem;
+  }
+  .calendar-strip::-webkit-scrollbar {
+    display: none;
+  }
+  .cal-card {
+    flex: 0 0 74vw;
+    max-width: 260px;
+    scroll-snap-align: start;
+    padding: 1rem;
+    gap: 0.4rem;
+  }
+  .cal-card__day {
+    font-size: 1.75rem;
+  }
+  .cal-card__title {
+    font-size: 1.05rem;
+  }
+  .events-offerings {
+    padding-block: 2.25rem;
+  }
+  .events-offerings__title {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+  .offerings-grid {
+    gap: 2rem;
+  }
+  .offering-card {
+    gap: 1rem;
+  }
+  .offering-card__media .media-frame {
+    aspect-ratio: 16 / 10 !important;
+  }
+  .offering-card__title {
+    margin-top: 0.6rem;
+    font-size: 1.45rem;
+  }
+  .offering-card__desc {
+    margin-top: 0.45rem;
+    font-size: 0.88rem;
+    line-height: 1.45;
+  }
+  .offering-card__highlights {
+    margin-top: 0.7rem;
+    font-size: 0.82rem;
+    gap: 0.25rem;
+  }
+  .events-enquiry {
+    padding-block: 2.25rem;
+  }
+  .events-enquiry__grid {
+    gap: 1.5rem;
+  }
+  .events-enquiry__form-wrap {
+    padding: 1.15rem;
+  }
+}

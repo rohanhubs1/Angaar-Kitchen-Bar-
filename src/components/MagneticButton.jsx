@@ -25,11 +25,10 @@ export function MagneticButton({ children, strength = 0.28, className = '', ...p
   return (
     <span
       ref={ref}
-      className={className}
+      className={`magnetic-btn ${className}`.trim()}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
       style={{
-        display: 'inline-block',
         transform: `translate3d(${offset.x}px, ${offset.y}px, 0)`,
         transition: offset.x === 0 && offset.y === 0 ? 'transform 0.45s cubic-bezier(0.22, 1, 0.36, 1)' : 'transform 0.12s ease-out',
       }}
